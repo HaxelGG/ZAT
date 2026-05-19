@@ -1,0 +1,64 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Data
+data/
+*.db
+*.sqlite
+*.sqlite3
+backtester/data/*.csv
+backtester/data/*.parquet
+backtester/results/*
+!backtester/results/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Obsidian local
+obsidian-vault/.obsidian/workspace*
+obsidian-vault/.trash/
+
+# Trade journals with potentially sensitive PnL
+obsidian-vault/03 - Trade Journal/*.md
+!obsidian-vault/03 - Trade Journal/.gitkeep
+!obsidian-vault/03 - Trade Journal/_template.md
+
+# Docker
+.docker-volumes/
